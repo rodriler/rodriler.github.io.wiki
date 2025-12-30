@@ -1,1 +1,3 @@
-Welcome to the rodriler.github.io wiki!
+- [Compact Resume]()
+- [Full Resume](url)
+
