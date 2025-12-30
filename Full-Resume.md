@@ -1,7 +1,9 @@
 # Rodrigo Leroux 
 
 📍 Pleasant Hill, CA 
+
 📧 rodriler@tenderfoot.net 
+
 [www.linkedin.com/in/rodriler](http://www.linkedin.com/in/rodriler) 
 
 ## 🦊 Summary
